@@ -110,7 +110,3 @@ Key parameters can be adjusted near the top of the notebook:
 - Data partitioning across clients is done by simple contiguous array splitting (not IID shuffling), which can result in non-uniform class distributions between clients — the notebook visualizes this via `client_label_distribution.png`.
 - Reproducibility is set with fixed seeds for both NumPy and PyTorch (`seed=42`).
 - The notebook includes a runtime patch for `wfdb`'s annotation parser to maintain compatibility with NumPy 2.x.
-
-## License
-
-No license file is currently included in this repository. Add one if you intend to allow reuse.
